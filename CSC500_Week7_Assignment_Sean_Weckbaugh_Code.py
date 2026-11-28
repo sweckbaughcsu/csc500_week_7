@@ -14,18 +14,18 @@ def main():
     #prompt the user for a course number
     print("Please enter a course number.")
     #convert to uppercase, so csc101 and CSC101 mean the same thing
-    respone = input().strip().upper()
+    response = input().strip().upper()
 
     #if a key is found, print the room number, instructor and meeting time
-    if respone in rooms_dict:
-        print("Room Number:", rooms_dict[respone])
+    if response in rooms_dict:
+        print("Room Number:", rooms_dict[response])
         #the instructors dictionary has the same keys as the rooms dictionary
-        print("Instructor:", instructors_dict[respone])
+        print("Instructor:", instructors_dict[response])
         #the times dictionary has the same keys as the rooms dictionary
-        print("Meeting Time:", times_dict[respone])
+        print("Meeting Time:", times_dict[response])
     else:
         #print a friendly error message if the course number is not found
-        print("Sorry, course number", respone, " is not found. Please try again.")
+        print("Sorry, course number", response, " is not found. Please try again.")
 
 #unit test routine
 def unit_tests():
